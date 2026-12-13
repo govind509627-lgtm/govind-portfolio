@@ -1,0 +1,873 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Govind Kumar - Full Stack Developer building web, mobile and AI products.">
+  <title>Govind Kumar | Full Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#home" class="logo">GK<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#freelance">Freelance</a>
+      <a href="#work">Work</a>
+      <a href="#products">Products</a>
+      <a href="#notes">Notes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span id="themeIcon">☾</span>
+      </button>
+      <a href="#contact" class="nav-cta">Let's talk ↗</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+
+        <h1>Building web,<br>mobile & <span>AI products.</span></h1>
+
+        <p class="hero-description">
+          I'm <strong>Govind Kumar</strong>, a software engineer from
+          Darbhanga, India — engineering products that solve real-world problems.
+        </p>
+
+        <p class="hero-description secondary-description">
+          I build modern web applications, intelligent systems and digital
+          experiences with a focus on clean design and useful technology.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#work" class="btn btn-primary">Explore my work ↗</a>
+          <a href="#contact" class="btn btn-outline">Start a conversation</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="#" target="_blank">GitHub ↗</a>
+          <a href="#" target="_blank">LinkedIn ↗</a>
+          <a href="#about">About me ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-image-area reveal">
+        <div class="image-caption">THE PERSON BEHIND THE CODE</div>
+        <img src="images/profile.jpeg" alt="Govind Kumar" class="profile-image">
+        <div class="image-bottom-caption">
+          <span>GOVIND KUMAR</span>
+          <span>DEVELOPER / ENGINEER</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- METRICS -->
+    <section class="metrics section reveal">
+      <div class="metric">
+        <h2>11<span>+</span></h2>
+        <p>Projects built</p>
+      </div>
+      <div class="metric">
+        <h2>10<span>+</span></h2>
+        <p>Technology areas explored</p>
+      </div>
+      <div class="metric">
+        <h2>01</h2>
+        <p>Curious mind, always learning</p>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section class="tech-strip">
+      <p>TECHNOLOGIES I WORK WITH</p>
+      <div class="tech-list">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>React</span><span>Node.js</span><span>Python</span>
+        <span>PHP</span><span>MongoDB</span><span>MySQL</span>
+        <span>Machine Learning</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section content-section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>I turn ideas into <span>digital experiences.</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-intro reveal">
+          <h3>A developer who loves building useful things.</h3>
+        </div>
+
+        <div class="about-description reveal">
+          <p>
+            I'm Govind Kumar, a Computer Science and Engineering graduate
+            from B. P. Mandal College of Engineering, Madhepura, Bihar.
+          </p>
+          <p>
+            I enjoy developing full-stack applications, exploring artificial
+            intelligence and creating software that makes everyday tasks easier.
+            My work includes education platforms, management systems,
+            machine learning applications and productivity tools.
+          </p>
+          <a href="#contact" class="text-link">Let's build something together ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section content-section" id="services">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / SERVICES</p>
+        <h2>What I can <span>help build.</span></h2>
+        <p class="section-subtitle">Technology and creativity working together.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <span class="service-number">01</span>
+          <div class="service-icon">⌘</div>
+          <h3>Web Development</h3>
+          <p>Responsive websites, web applications and full-stack platforms.</p>
+          <span class="service-tags">HTML · CSS · JavaScript · React</span>
+        </article>
+
+        <article class="service-card reveal">
+          <span class="service-number">02</span>
+          <div class="service-icon">✳</div>
+          <h3>AI & Machine Learning</h3>
+          <p>Intelligent applications, predictive models and AI-powered tools.</p>
+          <span class="service-tags">Python · ML · RAG</span>
+        </article>
+
+        <article class="service-card reveal">
+          <span class="service-number">03</span>
+          <div class="service-icon">◈</div>
+          <h3>Backend Development</h3>
+          <p>APIs, databases, authentication and application logic.</p>
+          <span class="service-tags">Node.js · Express · PHP · SQL</span>
+        </article>
+
+        <article class="service-card reveal">
+          <span class="service-number">04</span>
+          <div class="service-icon">▧</div>
+          <h3>UI & UX Development</h3>
+          <p>Clean interfaces and user-friendly digital experiences.</p>
+          <span class="service-tags">Responsive · Modern UI · UX</span>
+        </article>
+      </div>
+    </section>
+
+
+<!-- =========================================
+     FREELANCE HUB
+========================================= -->
+
+<section class="freelance-section" id="freelance">
+  <div class="freelance-container">
+
+    <!-- HERO -->
+    <div class="freelance-heading">
+      <span class="section-label">03 / FREELANCE SERVICES</span>
+
+      <h2>
+        Let's build something
+        <span>great together.</span>
+      </h2>
+
+      <p>
+        I help individuals, startups and businesses turn their ideas
+        into useful digital products, creative content and technology
+        solutions.
+      </p>
+
+      <div class="freelance-status">
+        <span class="status-dot"></span>
+        Available for freelance projects
+      </div>
+    </div>
+
+    <!-- ALL 10 SERVICES -->
+    <div class="freelance-block">
+      <div class="freelance-block-heading">
+        <span>01</span>
+        <h3>Services I offer</h3>
+      </div>
+
+      <p class="freelance-block-description">
+        Explore the services and solutions available for your next project.
+      </p>
+
+      <div class="freelance-services-grid">
+
+        <article class="freelance-service-card">
+          <span class="service-number">01 / WRITING</span>
+          <h4>Content Writing</h4>
+          <p>Blog posts, website content, articles, product descriptions and professional writing.</p>
+          <div class="service-tags">
+            <span>Blog Writing</span><span>Articles</span><span>Website Content</span>
+          </div>
+        </article>
+
+        <article class="freelance-service-card">
+          <span class="service-number">02 / DESIGN</span>
+          <h4>Graphic Designing</h4>
+          <p>Creative graphics, banners, social media posts, presentations and visual designs.</p>
+          <div class="service-tags">
+            <span>Social Graphics</span><span>Posters</span><span>Branding</span>
+          </div>
+        </article>
+
+        <article class="freelance-service-card">
+          <span class="service-number">03 / VIDEO</span>
+          <h4>Video Editing</h4>
+          <p>Video editing for reels, shorts, promotional videos and social media content.</p>
+          <div class="service-tags">
+            <span>Reels</span><span>Shorts</span><span>Video Editing</span>
+          </div>
+        </article>
+
+        <article class="freelance-service-card">
+          <span class="service-number">04 / DEVELOPMENT</span>
+          <h4>Web Development</h4>
+          <p>Responsive websites, landing pages, business websites and full-stack applications.</p>
+          <div class="service-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+          </div>
+        </article>
+
+        <article class="freelance-service-card">
+          <span class="service-number">05 / MARKETING</span>
+          <h4>Digital Marketing & SEO</h4>
+          <p>Keyword research, website optimization, SEO and digital marketing support.</p>
+          <div class="service-tags">
+            <span>SEO</span><span>Keywords</span><span>Marketing</span>
+          </div>
+        </article>
+
+        <article class="freelance-service-card">
+          <span class="service-number">06 / SOCIAL MEDIA</span>
+          <h4>Social Media Management</h4>
+          <p>Content planning, post scheduling, profile management and engagement support.</p>
+          <div class="service-tags">
+            <span>Instagram</span><span>Facebook</span><span>Planning</span>
+          </div>
+        </article>
+
+        <article class="freelance-service-card">
+          <span class="service-number">07 / ADMIN SUPPORT</span>
+          <h4>Data Entry & Virtual Assistant</h4>
+          <p>Data organization, spreadsheet updates, online research and administrative assistance.</p>
+          <div class="service-tags">
+            <span>Excel</span><span>Google Sheets</span><span>Data Entry</span>
+          </div>
+        </article>
+
+        <article class="freelance-service-card">
+          <span class="service-number">08 / LANGUAGE</span>
+          <h4>Translation & Transcription</h4>
+          <p>Document translation, audio transcription and conversion of spoken content into text.</p>
+          <div class="service-tags">
+            <span>Hindi</span><span>English</span><span>Transcription</span>
+          </div>
+        </article>
+
+        <article class="freelance-service-card">
+          <span class="service-number">09 / APPLICATIONS</span>
+          <h4>App Development</h4>
+          <p>Mobile application planning, user interfaces and application development solutions.</p>
+          <div class="service-tags">
+            <span>Mobile Apps</span><span>UI</span><span>Development</span>
+          </div>
+        </article>
+
+        <article class="freelance-service-card">
+          <span class="service-number">10 / ARTIFICIAL INTELLIGENCE</span>
+          <h4>AI & Prompt Engineering</h4>
+          <p>AI-powered workflows, prompt design, AI tool integration and intelligent solutions.</p>
+          <div class="service-tags">
+            <span>AI Tools</span><span>Prompt Design</span><span>Automation</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- SELECTED PROJECTS -->
+    <div class="freelance-block">
+      <div class="freelance-block-heading">
+        <span>02</span>
+        <h3>Selected work</h3>
+      </div>
+
+      <p class="freelance-block-description">
+        A selection of projects demonstrating my development experience.
+      </p>
+
+      <div class="freelance-project-grid">
+
+        <article class="freelance-project">
+          <span>WEB APPLICATION</span>
+          <h4>TubeAcademy</h4>
+          <p>A learning management platform with Admin, Teacher and Student roles.</p>
+          <small>React · Node.js · Express · MongoDB</small>
+        </article>
+
+        <article class="freelance-project">
+          <span>AI / MACHINE LEARNING</span>
+          <h4>Heart Disease Prediction</h4>
+          <p>A machine learning application that predicts heart disease risk using health input data.</p>
+          <small>Python · Flask · Machine Learning</small>
+        </article>
+
+        <article class="freelance-project">
+          <span>MANAGEMENT SYSTEM</span>
+          <h4>Alumni Management System</h4>
+          <p>A college alumni management application for managing records and information.</p>
+          <small>PHP · MySQL</small>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- PROCESS -->
+    <div class="freelance-block">
+      <div class="freelance-block-heading">
+        <span>03</span>
+        <h3>How I work</h3>
+      </div>
+
+      <div class="freelance-process-grid">
+        <div class="freelance-process-item">
+          <span>01</span>
+          <h4>Discovery</h4>
+          <p>Understand your idea, goals and requirements.</p>
+        </div>
+
+        <div class="freelance-process-item">
+          <span>02</span>
+          <h4>Planning</h4>
+          <p>Define features, timeline and project scope.</p>
+        </div>
+
+        <div class="freelance-process-item">
+          <span>03</span>
+          <h4>Development</h4>
+          <p>Build, test and improve your solution.</p>
+        </div>
+
+        <div class="freelance-process-item">
+          <span>04</span>
+          <h4>Delivery</h4>
+          <p>Deliver the completed project and support handover.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHY WORK WITH ME -->
+    <div class="freelance-why">
+      <div>
+        <span class="section-label">04 / WHY COLLABORATE</span>
+        <h3>Focused on useful work, clear communication and quality.</h3>
+      </div>
+
+      <div class="freelance-benefits">
+        <p>✓ Solutions based on your requirements</p>
+        <p>✓ Responsive and user-friendly interfaces</p>
+        <p>✓ Clear project communication</p>
+        <p>✓ Organized and maintainable code</p>
+        <p>✓ Testing before project delivery</p>
+        <p>✓ Discussion of support after delivery</p>
+      </div>
+    </div>
+
+    <!-- PRICING -->
+    <div class="freelance-pricing">
+      <span class="section-label">05 / PROJECT PRICING</span>
+      <h3>Every project is different.</h3>
+      <p>
+        Pricing depends on features, complexity, timeline and requirements.
+        Share your idea to receive a custom project estimate.
+      </p>
+
+      <a href="#freelance-contact" class="freelance-outline-btn">
+        Request a project quote ↗
+      </a>
+    </div>
+
+    <!-- FAQ -->
+    <div class="freelance-block">
+      <div class="freelance-block-heading">
+        <span>06</span>
+        <h3>Frequently asked questions</h3>
+      </div>
+
+      <div class="freelance-faq">
+
+        <details>
+          <summary>What kind of services do you offer?</summary>
+          <p>I offer services across writing, design, video, development, marketing, data support, language services and AI.</p>
+        </details>
+
+        <details>
+          <summary>How can I discuss my project?</summary>
+          <p>Use the enquiry form below or contact me directly through WhatsApp or email.</p>
+        </details>
+
+        <details>
+          <summary>How much does a project cost?</summary>
+          <p>The cost depends on project requirements, features and timeline. A custom estimate can be discussed.</p>
+        </details>
+
+        <details>
+          <summary>Do you work on existing websites?</summary>
+          <p>Yes, you can contact me to discuss website redesign, improvements and bug fixing.</p>
+        </details>
+
+        <details>
+          <summary>How will I receive project updates?</summary>
+          <p>Project progress and important changes can be discussed during the development process.</p>
+        </details>
+
+      </div>
+    </div>
+
+    <!-- CLIENT ENQUIRY FORM -->
+    <div class="freelance-contact" id="freelance-contact">
+
+      <div class="freelance-contact-info">
+        <span class="section-label">07 / START A PROJECT</span>
+
+        <h3>Have a project in mind?</h3>
+
+        <p>
+          Tell me about your idea. Let's discuss how we can bring it to life.
+        </p>
+
+        <a href="https://wa.me/916299136160" target="_blank" rel="noopener noreferrer">
+          Chat on WhatsApp ↗
+        </a>
+
+        <a href="mailto:your-email@example.com">
+          Send an email ↗
+        </a>
+      </div>
+
+      <form id="freelanceEnquiryForm" class="freelance-form">
+
+        <label for="clientName">Your name</label>
+        <input type="text" id="clientName" placeholder="Enter your name" required>
+
+        <label for="clientEmail">Email address</label>
+        <input type="email" id="clientEmail" placeholder="Enter your email" required>
+
+        <label for="projectType">Select a service</label>
+        <select id="projectType" required>
+          <option value="">Choose a service</option>
+          <option>Content Writing</option>
+          <option>Graphic Designing</option>
+          <option>Video Editing</option>
+          <option>Web Development</option>
+          <option>Digital Marketing & SEO</option>
+          <option>Social Media Management</option>
+          <option>Data Entry & Virtual Assistant</option>
+          <option>Translation & Transcription</option>
+          <option>App Development</option>
+          <option>AI & Prompt Engineering</option>
+          <option>Other / Multiple Services</option>
+        </select>
+
+        <label for="projectBudget">Estimated budget</label>
+        <select id="projectBudget">
+          <option value="">Select your budget</option>
+          <option>Under ₹5,000</option>
+          <option>₹5,000 – ₹10,000</option>
+          <option>₹10,000 – ₹25,000</option>
+          <option>₹25,000 – ₹50,000</option>
+          <option>₹50,000+</option>
+          <option>Let's discuss</option>
+        </select>
+
+        <label for="projectDeadline">Expected timeline</label>
+        <select id="projectDeadline">
+          <option value="">Select timeline</option>
+          <option>Within a week</option>
+          <option>1–2 weeks</option>
+          <option>2–4 weeks</option>
+          <option>More than a month</option>
+          <option>Flexible</option>
+        </select>
+
+        <label for="projectDetails">Project details</label>
+        <textarea id="projectDetails" rows="5"
+          placeholder="Describe your project and requirements..." required></textarea>
+
+        <button type="submit" class="freelance-submit">
+          Send Project Enquiry ↗
+        </button>
+
+        <p class="freelance-form-note">
+          Your enquiry will open in WhatsApp for sending.
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- WORK -->
+    
+<section class="section content-section work-clean" id="work">
+
+    <div class="section-heading work-clean-heading reveal">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Things I've <span>built.</span></h2>
+        <p class="section-subtitle">
+            A selection of projects, ideas and applications I've worked on.
+        </p>
+    </div>
+
+    <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">All projects</button>
+        <button class="filter-btn" data-filter="web">Web development</button>
+        <button class="filter-btn" data-filter="ai">AI / ML</button>
+        <button class="filter-btn" data-filter="tools">Applications</button>
+    </div>
+
+    <div class="projects-grid work-clean-grid">
+
+        <article class="project-card reveal" data-category="web">
+            <div class="work-card-top"><span class="work-index">01</span><span class="work-category">WEB DEVELOPMENT</span><span class="work-arrow">↗</span></div>
+            <h3>TubeAcademy</h3>
+            <p>A learning management platform with dedicated dashboards for students, teachers and administrators.</p>
+            <div class="work-tags"><span>MERN</span><span>MongoDB</span><span>React</span><span>Node.js</span></div>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+            <div class="work-card-top"><span class="work-index">02</span><span class="work-category">WEB DEVELOPMENT</span><span class="work-arrow">↗</span></div>
+            <h3>Alumni Management System</h3>
+            <p>A college platform to manage alumni information, events, courses and student connections.</p>
+            <div class="work-tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai">
+            <div class="work-card-top"><span class="work-index">03</span><span class="work-category">AI / MACHINE LEARNING</span><span class="work-arrow">↗</span></div>
+            <h3>Heart Disease Prediction</h3>
+            <p>A machine learning application that predicts possible heart disease using patient health parameters.</p>
+            <div class="work-tags"><span>Python</span><span>Flask</span><span>Machine Learning</span></div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai">
+            <div class="work-card-top"><span class="work-index">04</span><span class="work-category">AI APPLICATION</span><span class="work-arrow">↗</span></div>
+            <h3>AI Resume Analyzer</h3>
+            <p>An AI-powered project concept for analyzing resumes and helping users understand their profiles.</p>
+            <div class="work-tags"><span>AI</span><span>Resume Analysis</span></div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai">
+            <div class="work-card-top"><span class="work-index">05</span><span class="work-category">AI APPLICATION</span><span class="work-arrow">↗</span></div>
+            <h3>Smart Document Chatbot</h3>
+            <p>A document question-answering application based on Retrieval-Augmented Generation (RAG).</p>
+            <div class="work-tags"><span>RAG</span><span>AI</span><span>Chatbot</span></div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai">
+            <div class="work-card-top"><span class="work-index">06</span><span class="work-category">MACHINE LEARNING</span><span class="work-arrow">↗</span></div>
+            <h3>Fraud Detection System</h3>
+            <p>A machine learning project focused on identifying potentially fraudulent transactions.</p>
+            <div class="work-tags"><span>Python</span><span>Machine Learning</span></div>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+            <div class="work-card-top"><span class="work-index">07</span><span class="work-category">WEB DEVELOPMENT</span><span class="work-arrow">↗</span></div>
+            <h3>Hospital Management System</h3>
+            <p>A management application concept for organizing hospital information and daily workflows.</p>
+            <div class="work-tags"><span>Web Development</span><span>Database</span></div>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+            <div class="work-card-top"><span class="work-index">08</span><span class="work-category">WEB DEVELOPMENT</span><span class="work-arrow">↗</span></div>
+            <h3>Job Portal</h3>
+            <p>A platform concept connecting job seekers with employment opportunities.</p>
+            <div class="work-tags"><span>Web Development</span><span>Database</span></div>
+        </article>
+
+        <article class="project-card reveal" data-category="tools">
+            <div class="work-card-top"><span class="work-index">09</span><span class="work-category">APPLICATION</span><span class="work-arrow">↗</span></div>
+            <h3>Expense Tracker with Insights</h3>
+            <p>An expense management application for tracking spending and understanding financial habits.</p>
+            <div class="work-tags"><span>Application</span><span>Analytics</span></div>
+        </article>
+
+        <article class="project-card reveal" data-category="tools">
+            <div class="work-card-top"><span class="work-index">10</span><span class="work-category">APPLICATION</span><span class="work-arrow">↗</span></div>
+            <h3>Task Management Tool</h3>
+            <p>A productivity application for organizing tasks and managing everyday work.</p>
+            <div class="work-tags"><span>Productivity</span><span>Application</span></div>
+        </article>
+
+        <article class="project-card reveal" data-category="tools">
+            <div class="work-card-top"><span class="work-index">11</span><span class="work-category">APPLICATION</span><span class="work-arrow">↗</span></div>
+            <h3>Cloud File Storage</h3>
+            <p>A file storage application concept for organizing and accessing files digitally.</p>
+            <div class="work-tags"><span>Cloud</span><span>File Management</span></div>
+        </article>
+
+    </div>
+</section>
+
+   
+<!-- PRODUCTS -->
+<section class="section content-section products-clean" id="products">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">04 / PRODUCTS</p>
+        <h2>Ideas into <span>reality.</span></h2>
+    </div>
+
+    <div class="products-editorial reveal">
+
+        <div class="products-editorial-heading">
+            <span>AN ONGOING JOURNEY</span>
+            <h3>Creating digital experiences that make a difference.</h3>
+        </div>
+
+        <div class="products-editorial-description">
+            <p>
+                I believe great products start with simple ideas.
+                My focus is on exploring technology, building useful
+                applications and turning real-world problems into
+                meaningful digital experiences.
+            </p>
+
+            <a href="#work" class="products-work-link">
+                EXPLORE SELECTED WORK <span>↗</span>
+            </a>
+        </div>
+
+    </div>
+
+    <div class="products-bottom-line">
+        <span>DESIGN</span>
+        <span>DEVELOPMENT</span>
+        <span>EXPERIMENTATION</span>
+        <span>CONTINUOUS LEARNING</span>
+    </div>
+
+</section>
+
+
+    
+
+<!-- PREMIUM NOTES SECTION -->
+<section class="section content-section notes-premium" id="notes">
+
+    <div class="notes-header reveal">
+        <div>
+            <p class="eyebrow">05 / NOTES & INSIGHTS</p>
+            <h2>Curiosity leads<br>to <span>creation.</span></h2>
+        </div>
+        <p class="notes-intro">
+            A space for ideas, technical discoveries and lessons
+            collected throughout my journey as a developer.
+        </p>
+    </div>
+
+    <div class="notes-premium-list">
+
+        <article class="notes-premium-item reveal">
+            <div class="notes-meta">
+                <span>01</span>
+                <span>DEVELOPMENT</span>
+            </div>
+            <div class="notes-main">
+                <h3>The art of building full-stack applications</h3>
+                <p>
+                    Exploring frontend experiences, backend architecture,
+                    APIs and the connections that bring modern applications together.
+                </p>
+            </div>
+            <div class="notes-action">
+                <span>COMING SOON</span>
+                <span class="notes-icon">↗</span>
+            </div>
+        </article>
+
+        <article class="notes-premium-item reveal">
+            <div class="notes-meta">
+                <span>02</span>
+                <span>ARTIFICIAL INTELLIGENCE</span>
+            </div>
+            <div class="notes-main">
+                <h3>Understanding the world of AI & ML</h3>
+                <p>
+                    Exploring machine learning, intelligent systems,
+                    practical experiments and AI-powered solutions.
+                </p>
+            </div>
+            <div class="notes-action">
+                <span>COMING SOON</span>
+                <span class="notes-icon">↗</span>
+            </div>
+        </article>
+
+        <article class="notes-premium-item reveal">
+            <div class="notes-meta">
+                <span>03</span>
+                <span>ENGINEERING</span>
+            </div>
+            <div class="notes-main">
+                <h3>Thinking beyond writing code</h3>
+                <p>
+                    Learning problem-solving, clean architecture,
+                    thoughtful design and the fundamentals of better software.
+                </p>
+            </div>
+            <div class="notes-action">
+                <span>COMING SOON</span>
+                <span class="notes-icon">↗</span>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="notes-premium-footer">
+        <span>DOCUMENTING THE JOURNEY</span>
+        <span>LEARN. BUILD. REPEAT. ↗</span>
+    </div>
+
+</section>
+
+
+
+    <!-- SKILLS -->
+    <section class="section content-section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">06 / TOOLKIT</p>
+        <h2>Tools of my <span>trade.</span></h2>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skills-intro reveal">
+          <h3>Technologies I use to bring ideas to life.</h3>
+          <p>My toolkit spans frontend development, backend systems, databases and AI/ML exploration.</p>
+        </div>
+
+        <div class="skills-groups reveal">
+          <div class="skill-group">
+            <h4>FRONTEND</h4>
+            <div class="skill-pills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Tailwind CSS</span></div>
+          </div>
+          <div class="skill-group">
+            <h4>BACKEND</h4>
+            <div class="skill-pills"><span>Node.js</span><span>Express.js</span><span>PHP</span><span>Python</span></div>
+          </div>
+          <div class="skill-group">
+            <h4>DATABASE & TOOLS</h4>
+            <div class="skill-pills"><span>MongoDB</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>Postman</span></div>
+          </div>
+          <div class="skill-group">
+            <h4>AI & DATA</h4>
+            <div class="skill-pills"><span>Machine Learning</span><span>Flask</span><span>RAG</span><span>Data Analysis</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section content-section" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">07 / JOURNEY</p>
+        <h2>Learning by <span>building.</span></h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="timeline-date">2022 — 2026</span>
+          <div>
+            <h3>B.Tech — Computer Science & Engineering</h3>
+            <p>B. P. Mandal College of Engineering, Madhepura, Bihar</p>
+            <span>Academic foundation in computer science and software development.</span>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="timeline-date">PROJECT WORK</span>
+          <div>
+            <h3>Full-stack & AI Projects</h3>
+            <p>Hands-on development and experimentation</p>
+            <span>Building projects across web development, management systems and AI/ML.</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section content-section" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">08 / EDUCATION</p>
+        <h2>The foundation <span>behind the work.</span></h2>
+      </div>
+
+      <div class="education-card reveal">
+        <div class="education-year">2022 — 2026</div>
+        <div>
+          <h3>Bachelor of Technology</h3>
+          <p>Computer Science & Engineering</p>
+          <p>B. P. Mandal College of Engineering, Madhepura, Bihar</p>
+          <span>Bihar Engineering University</span>
+        </div>
+        <span class="education-mark">B.Tech</span>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="contact-content reveal">
+        <p class="eyebrow">09 / CONTACT</p>
+        <h2>Have an idea?<br><span>Let's make it real.</span></h2>
+        <p>I'm open to opportunities, collaborations and interesting conversations.</p>
+        <a href="mailto:your-govind509627@gmail.com" class="btn btn-primary">Get in touch ↗</a>
+      </div>
+
+      <div class="contact-details reveal">
+        <div><span>EMAIL</span><a href="mailto:your-email@example.com">your-govind509627@gmai.com ↗</a></div>
+        <div><span>PHONE / WHATSAPP</span><a href="https://wa.me/916299136160" target="_blank">+91 6299136160 ↗</a></div>
+        <div><span>LOCATION</span><p>Darbhanga, India</p></div>
+        <div><span>SOCIAL</span><p><a href="#" target="_blank">GitHub ↗</a> · <a href="#" target="_blank">LinkedIn ↗</a></p></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">GK<span>.</span></a>
+    <p>Designed & built by Govind Kumar.</p>
+    <a href="#home">Back to top ↑</a>
+    <span>© <span id="year"></span> All rights reserved.</span>
+  </footer>
+</body>
+</html>
